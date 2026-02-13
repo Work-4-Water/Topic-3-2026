@@ -1,0 +1,1750 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bwFrame xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" default_layout="pxabnsnfns00001110111" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" outputtype="undefined" theme="unified" themeAccentColor="0x134871">
+  <layouts>
+    <layout name="npnxnanbsnfns00001110111" font="Lato" controllayout="npnxnanbsnfns00001110111" colorscheme="pxabnsnfns00001110111" string_table="pxabnsnfns00001110111" />
+    <layout name="pxabnsnfns00001110111" font="Lato" controllayout="pxabnsnfns00001110111" colorscheme="pxabnsnfns00001110111" string_table="pxabnsnfns00001110111" />
+    <layout name="npxnabnsnfns00001110111" font="Lato" controllayout="npxnabnsnfns00001110111" colorscheme="pxabnsnfns00001110111" string_table="pxabnsnfns00001110111" />
+    <layout name="npnxnanbnsnfns00001110111" font="Lato" controllayout="npnxnanbnsnfns00001110111" colorscheme="pxabnsnfns00001110111" string_table="pxabnsnfns00001110111" />
+    <layout name="pxabnsnfns00001110110" font="Lato" controllayout="pxabnsnfns00001110110" colorscheme="pxabnsnfns00001110111" string_table="pxabnsnfns00001110111" />
+  </layouts>
+  <control_options>
+    <optiongroups>
+      <optiongroup name="sidebaroptions">
+        <options>
+          <option name="title_enabled" value="true">
+            <options>
+              <option name="title_text" value="Work-4-Water Topic 3" />
+            </options>
+          </option>
+          <option name="logo_enabled" value="false">
+            <options />
+          </option>
+          <option name="sidebar_enabled" value="true">
+            <options>
+              <option name="sidebarpos" value="left" />
+              <option name="closed" value="false" />
+            </options>
+          </option>
+          <optionlist name="tabs">
+            <listitems>
+              <listitem name="resources" value="true" group="linkright" />
+              <listitem name="customlink" value="true" group="linkright">
+                <properties>
+                  <property name="title" value="TOPIC TERMINOLOGY" />
+                  <property name="data" value="686V7Q2kUiS" />
+                  <property name="ignoreSlideLock" value="true" />
+                </properties>
+              </listitem>
+              <listitem name="outline" value="true" group="sidebar" />
+              <listitem name="glossary" value="true" group="sidebar" />
+              <listitem name="transcript" value="false" group="sidebar" />
+            </listitems>
+          </optionlist>
+          <option name="time_enabled" value="false">
+            <options>
+              <option name="time_format" value="" />
+            </options>
+          </option>
+          <option name="video_enabled" value="false">
+            <options>
+              <option name="height" value="135" />
+            </options>
+          </option>
+          <option name="logoAltText" />
+        </options>
+      </optiongroup>
+      <optiongroup name="menuoptions">
+        <options>
+          <option name="flow" value="free" />
+          <option name="wraplistitems" value="true" />
+          <option name="tooltips" value="true" />
+          <option name="autocollapse" value="true" />
+          <option name="autonumber" value="false" />
+          <option name="enableresultsicons" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="controls">
+        <options>
+          <option name="volume" value="true" />
+          <option name="seekbar" value="false">
+            <options>
+              <option name="readonly" value="false" />
+              <option name="readonlyOnce" value="false" />
+            </options>
+          </option>
+          <option name="pauseplay" value="false" />
+          <option name="replay" value="false" />
+          <option name="search" value="true" />
+          <option name="closed_captions" value="true" />
+          <option name="settings" value="true" />
+          <option name="fullScreenToggle" value="true" />
+          <option name="playbackSpeedControl" value="false" />
+        </options>
+      </optiongroup>
+      <optiongroup name="bottombaroptions">
+        <options>
+          <option name="bottombar_enabled" value="true" />
+        </options>
+      </optiongroup>
+      <optiongroup name="buttonoptions">
+        <options>
+          <option name="next" value="icontext" />
+          <option name="previous" value="icontext" />
+          <option name="submit" value="icontext" />
+        </options>
+      </optiongroup>
+      <optiongroup name="ccOptions">
+        <options>
+          <option name="font" value="Lato" />
+          <option name="size" value="100" />
+          <option name="placement" value="100" />
+          <option name="backgroundColor" value="#000000FF" />
+          <option name="color" value="#FFFFFFFF" />
+        </options>
+      </optiongroup>
+    </optiongroups>
+  </control_options>
+  <control_layouts>
+    <control_layout name="npnxnanbsnfns00001110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="true" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00001110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npxnabnsnfns00001110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns00001110111">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="true" />
+    </control_layout>
+    <control_layout name="pxabnsnfns00001110110">
+      <control name="volume" enabled="true" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="false" />
+      <control name="previous" enabled="true" />
+      <control name="next" enabled="true" />
+      <control name="swipeleft" enabled="true" />
+      <control name="swiperight" enabled="true" />
+      <control name="fullScreenToggle" enabled="true" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="true" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+  </control_layouts>
+  <colorschemes>
+    <colorscheme name="pxabnsnfns00001110111">
+      <color_group name="accessibility">
+        <group_colors>
+          <color name="focus_rect">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFF00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="focus_rect_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x002060" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="HTML">
+        <group_colors>
+          <color name="htmlpage_bg_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="preloader">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanel">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="title_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x999999" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="infopanelpopup">
+        <group_colors>
+          <color name="link_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFF0000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="link_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="name_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bio_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="timer">
+        <group_colors>
+          <color name="duration">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="elapsed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFEE347" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="stroke">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xC7C7C7" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="window">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x316300" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4E4E4E" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="20" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="editor">
+        <group_colors>
+          <color name="slide_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="html_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x444444" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x222222" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="listitem">
+        <group_colors>
+          <color name="scene_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_text">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="viewed">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="lines">
+            <fill type="linear" rotation="90" />
+          </color>
+          <color name="selected_hover_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="glossary">
+        <group_colors>
+          <color name="selected_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="notes">
+        <group_colors>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="resource">
+        <group_colors>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="outline">
+        <group_colors>
+          <color name="search_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2D2D2D" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divc">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="transcript">
+        <group_colors>
+          <color name="heading_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="div">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="tabs">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bottom_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="seekcontrol">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_position">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="60" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="seek_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_icon_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="searchinput">
+        <group_colors>
+          <color name="text_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_active">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x292929" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="search_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="hover_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x457E13" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x3F8500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icon">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="outer_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg_in_tab">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x545454" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="scrollarea">
+        <group_colors>
+          <color name="detailb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6AA242" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="detaila">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x275000" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="icons">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x4B8A16" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="button_bg_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x479901" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x366F00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="menu">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="generic_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="94" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="right_shadow">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+                <color rgb="0x000000" alpha="30" stop="255" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="logo">
+        <group_colors>
+          <color name="shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x254B00" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="checkbox">
+        <group_colors>
+          <color name="hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xAFDD82" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="check">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2BC400" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2A5300" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="button">
+        <group_colors>
+          <color name="btn_icon_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_down">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_glow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="btn_on_dark_background_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="base">
+        <group_colors>
+          <color name="brandhighlight">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x134871" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="brandhighlight_secondary">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_hover">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="text_selected">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="diva">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="divb">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="0" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="menu_shade">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slide_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x282828" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="overlay_message">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="85" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="selected_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="separator">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="control_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="settings">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="panel_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="35" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x7C7C7C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_thumb_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xA2A2A2" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_on">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x134871" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_track_off">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="10" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="toggle_label">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="settings_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+      <color_group name="volume">
+        <group_colors>
+          <color name="panel_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x212121" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_inner">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x2B5500" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="thumb_bg">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_border">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x428C01" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_bg">
+            <fill type="linear" rotation="0">
+              <colors>
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="slider_shadow">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x000000" alpha="40" stop="0" />
+              </colors>
+            </fill>
+          </color>
+          <color name="volume_border_color">
+            <fill type="linear" rotation="90">
+              <colors>
+                <color rgb="0x454545" alpha="100" stop="0" />
+              </colors>
+            </fill>
+          </color>
+        </group_colors>
+      </color_group>
+    </colorscheme>
+  </colorschemes>
+  <string_tables>
+    <string_table name="pxabnsnfns00001110111">
+      <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
+      <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
+      <string id="acc_enter_fullscreen">Enter full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_exit_fullscreen">Exit full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_locked">locked</string>
+      <string id="acc_modern_video_captions">video captions</string>
+      <string id="acc_modern_video_fullscreen">full-screen video</string>
+      <string id="acc_modern_video_mute">mute video</string>
+      <string id="acc_modern_video_pause">pause video</string>
+      <string id="acc_modern_video_pip">picture-in-picture</string>
+      <string id="acc_modern_video_play">play video</string>
+      <string id="acc_modern_video_playback_speed">playback speed</string>
+      <string id="acc_modern_video_settings">video settings</string>
+      <string id="acc_modern_video_transcript">Open</string>
+      <string id="acc_modern_video_volume">video volume</string>
+      <string id="acc_mute">Mute (Ctrl+Alt+M)</string>
+      <string id="acc_next">Next (Ctrl+Alt+Period)</string>
+      <string id="acc_next_visual">Next (Ctrl+Alt+.)</string>
+      <string id="acc_pause">Pause (Ctrl+Alt+P)</string>
+      <string id="acc_play">Play (Ctrl+Alt+P)</string>
+      <string id="acc_playback_speed">Playback speed</string>
+      <string id="acc_previous">Previous (Ctrl+Alt+Comma)</string>
+      <string id="acc_previous_visual">Previous (Ctrl+Alt+,)</string>
+      <string id="acc_replay">Replay (Ctrl+Alt+R)</string>
+      <string id="acc_search_input">search</string>
+      <string id="acc_settings">Settings</string>
+      <string id="acc_skipnavigation">Back to top</string>
+      <string id="acc_slide_progress">slide progress</string>
+      <string id="acc_submit">Submit (Ctrl+Alt+S)</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
+      <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
+      <string id="acc_unmute">Unmute (Ctrl+Alt+M)</string>
+      <string id="acc_video_transcript_list">Transcipt</string>
+      <string id="acc_visited">visited</string>
+      <string id="acc_window_close">Close</string>
+      <string id="acc_window_move">Move window</string>
+      <string id="acc_window_options">Options</string>
+      <string id="acc_window_resize">Resize window</string>
+      <string id="accessible_text">Accessible text</string>
+      <string id="acctext_shortcut">Toggle accessible text</string>
+      <string id="action">Action</string>
+      <string id="alt_key">Alt</string>
+      <string id="background_audio">Background audio</string>
+      <string id="background_audio_shortcut">Toggle background audio</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="close">Close</string>
+      <string id="closed_captions">Captions</string>
+      <string id="closedcaptions_shortcut">Toggle captions</string>
+      <string id="comma_key">Comma</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="ctrl_key">Ctrl</string>
+      <string id="desktop_start">Start Course</string>
+      <string id="disabled_orientation">Please rotate your device</string>
+      <string id="enable_keyboardshortcuts">Enable keyboard shortcuts</string>
+      <string id="filter">Filter</string>
+      <string id="fullscreen_shortcut">Toggle full-screen</string>
+      <string id="glossary">Glossary</string>
+      <string id="keyboardshortcuts">Keyboard Shortcuts</string>
+      <string id="keyboardshortcuts_lower">Keyboard shortcuts</string>
+      <string id="mobile_start">Start Course</string>
+      <string id="modern_video_captions_label">Captions</string>
+      <string id="modern_video_captions_off">Off</string>
+      <string id="modern_video_captions_on">On</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="modern_video_playback_settings">Video Playback Settings</string>
+      <string id="modern_video_playback_speed_title">Playback Speed</string>
+      <string id="modern_video_settings_close">close video settings</string>
+      <string id="mute_shortcut">Mute / unmute</string>
+      <string id="next">NEXT</string>
+      <string id="next_shortcut">Next</string>
+      <string id="outline">Menu</string>
+      <string id="period_key">Period</string>
+      <string id="playback_speed_normal">Normal</string>
+      <string id="playback_speed_title">Playback Speed</string>
+      <string id="playpause_shortcut">Play / pause</string>
+      <string id="prev">PREV</string>
+      <string id="previous_shortcut">Previous</string>
+      <string id="progress_hour">hour</string>
+      <string id="progress_hours">hours</string>
+      <string id="progress_minute">minute</string>
+      <string id="progress_minutes">minutes</string>
+      <string id="progress_second">second</string>
+      <string id="progress_seconds">seconds</string>
+      <string id="question_mark_key">Question mark</string>
+      <string id="replay_shortcut">Replay</string>
+      <string id="resources">Resources</string>
+      <string id="restart">Restart</string>
+      <string id="resume">Resume</string>
+      <string id="search">Search...</string>
+      <string id="search_in">Search in:</string>
+      <string id="search_results">Search Results</string>
+      <string id="search_toggle">Search</string>
+      <string id="shift_key">Shift</string>
+      <string id="shortcut">Shortcut</string>
+      <string id="shortcuthelp">List keyboard shortcuts</string>
+      <string id="sidebar_toggle">Sidebar Toggle</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="streaming_video_local_playback_learn_more">Learn More</string>
+      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
+      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
+      <string id="submit">SUBMIT</string>
+      <string id="submit_shortcut">Submit</string>
+      <string id="terms">Terms</string>
+      <string id="three_image_audio">audio</string>
+      <string id="three_image_camera_down">camera moved down</string>
+      <string id="three_image_camera_left">camera moved left</string>
+      <string id="three_image_camera_right">camera moved right</string>
+      <string id="three_image_camera_up">camera moved up</string>
+      <string id="three_image_count_of_total">%count% of %total%</string>
+      <string id="three_image_count_of_total_visited">%count% of %total% visited</string>
+      <string id="three_image_hotspot">hotspot</string>
+      <string id="three_image_instructions">Use the w, a, s, and d keys to move around the 360 degree image. Press the tab key to jump to interactive markers and hotspots.</string>
+      <string id="three_image_interaction">360 degree image interaction</string>
+      <string id="three_image_interaction_free">free exploration mode</string>
+      <string id="three_image_interaction_guided">guided tour mode</string>
+      <string id="three_image_interaction_next">next</string>
+      <string id="three_image_interaction_prev">previous</string>
+      <string id="three_image_label">label</string>
+      <string id="three_image_marker">marker</string>
+      <string id="three_image_pause_audio">pause audio</string>
+      <string id="three_image_pause_video">pause video</string>
+      <string id="three_image_play_audio">play audio</string>
+      <string id="three_image_play_video">play video</string>
+      <string id="three_image_progress_audio">progress</string>
+      <string id="three_image_progress_video">progress</string>
+      <string id="three_image_tooltip">tooltip</string>
+      <string id="three_image_total_item">%total% item</string>
+      <string id="three_image_total_items">%total% items</string>
+      <string id="three_image_video">video</string>
+      <string id="three_image_video_volume">video volume</string>
+      <string id="togglezoom">Toggle zoom to fit</string>
+      <string id="transcript">Notes</string>
+      <string id="transcript_auto_scroll">Autoscroll</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="transcript_show_timestamp">Show timestamps</string>
+      <string id="video_transcript_resume_autoscroll">Resume autoscroll</string>
+      <string id="video_transcript_select_track">Select track</string>
+      <string id="video_transcript_title">Transcripts</string>
+      <string id="zoom_to_fit">Zoom to fit</string>
+      <string id="continue">Continue</string>
+    </string_table>
+  </string_tables>
+  <fonts>
+    <font name="Lato">
+      <files>
+        <file bold="true" italic="false" />
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+    <font name="Arial">
+      <files>
+        <file bold="false" italic="false" />
+      </files>
+    </font>
+  </fonts>
+  <sounds enabled="true" />
+  <nav_data>
+    <outline>
+      <links>
+        <slidelink slideid="_player.5oG0JyiLPjI.6PiwiJ9Radz" displaytext="Welcome" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.6d7Kt37TfbC" displaytext="Instructions" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.67JSR8RZbGi" displaytext="Course Topics" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.6Wh1ke1jR9i" displaytext="Introduction" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.6jNYZ57RNWN" displaytext="Learning Targets" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.6kIpI1LKERz" displaytext="Terminology" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.5uZacMviPto" displaytext="Main Menu" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.6MR6JgDGokE" displaytext="Section 1" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5oG0JyiLPjI.5pQVqocM40P" displaytext="Water Quality Tests" expand="false" type="slide" />
+            <slidelink slideid="_player.5oG0JyiLPjI.6kBtPP49qgT" displaytext="Nitrogen in Water" expand="false" type="slide" />
+            <slidelink slideid="_player.5oG0JyiLPjI.6BkIPfzeqEv" displaytext="The Nitrogen Cycle" expand="false" type="slide" />
+            <slidelink slideid="_player.5oG0JyiLPjI.62cohah4pRn" displaytext="Nitrification and Denitrification" expand="false" type="slide" />
+            <slidelink slideid="_player.5oG0JyiLPjI.5izI9v7ObI9" displaytext="NSF Overview" expand="false" type="slide" />
+            <slidelink slideid="_player.5oG0JyiLPjI.5sSDnd5a96g" displaytext="Check for Understanding" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5oG0JyiLPjI.5yedh0eAx6c" displaytext="Section 2" expand="false" type="slide">
+          <links>
+            <slidelink slideid="_player.5oG0JyiLPjI.6gPM3H8KEJO" displaytext="Soil and Wastewater Systems" expand="false" type="slide" />
+            <slidelink slideid="_player.5oG0JyiLPjI.6IYdyI7b9Tu" displaytext="Soil Characterization" expand="false" type="slide" />
+            <slidelink slideid="_player.5oG0JyiLPjI.6WVWvUStUfZ" displaytext="Perc Test" expand="false" type="slide" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.5oG0JyiLPjI.6W0mhlrbu7q" displaytext="Summary" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.5dnEIcUqw3v" displaytext="Next Steps" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.5ju6VBiD8ky" displaytext="Acknowledements" expand="false" type="slide" />
+        <slidelink slideid="_player.5oG0JyiLPjI.63y1zSpPyH2" displaytext="Exit" expand="false" type="slide" />
+      </links>
+    </outline>
+    <search>
+      <slidetext slideid="5oG0JyiLPjI.6PiwiJ9Radz" slidebank="false" type="slide">  start course start course start course introduction to hawai‘i water and wastewater sector work 4 water e komo mai</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6jNYZ57RNWN" slidebank="false" type="slide"> the importance of monitoring and testing the effectiveness of wastewater treatment processes. 1  the role of soil in wastewater treatment and disposal system installation. 2    the nitrogen cycle in wastewater and its impacts on the environment and human health.  3 in this topic, you will learn… topic 3 learning targets</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6kIpI1LKERz" slidebank="false" type="slide">   during this lesson, we'll introduce some specific terms. you can access this same page in the top right as you move through the webinar. if you need a complete course glossary, it's available in the top left. term definition description aerobic a process that requires oxygen for oxygen loving microorganisms to break down organic matter in wastewater. aerobic processes are essential in hawaiʻi’s wastewater treatment plants to ensure that effluent meets environmental standards before discharge, especially in areas with sensitive ecosystems like coral reefs and coastal waters. proper aeration systems are often used to treat wastewater in urban and tourist-heavy areas to avoid contamination of groundwater or nearby water bodies. anaerobic a process that occurs in the absence of oxygen where oxygen hating microorganisms break down organic matter in wastewater. hawaiʻi has been exploring anaerobic treatment systems, particularly in isolated or off-grid communities. anaerobic systems can help reduce the carbon footprint of wastewater treatment while managing organic waste efficiently, especially in areas where land and resources for traditional aerobic systems are limited. atu aerobic treatment unit in hawaiʻi, atus are often used for onsite wastewater treatment, particularly in rural and remote areas. these systems help treat wastewater before it enters the environment, minimizing the risk of contamination in sensitive areas like nearshore waters, which are crucial for tourism and local fisheries. basalt porous volcanic rock material that can be utilized as a filtration medium to remove contaminants and impurities from wastewater. hawaiʻi's volcanic landscape makes basalt an ideal material for wastewater filtration. it can be used in soil absorption systems, improving wastewater treatment in areas with limited access to centralized treatment facilities. the porous nature of basalt helps filter and treat effluent before it reaches groundwater or nearby surface waters. biological oxygen demand (bod) a measure of the amount of dissolved oxygen that microorganisms use for biochemical degradation of organic matter (e.g., waste) in water. bod is often used as an indicator of water quality and the level of organic pollution. high bod levels can deplete dissolved oxygen in water bodies, leading to harm to aquatic life and overall ecosystem health. high bod levels in hawaiʻi’s wastewater systems can deplete oxygen in the environment, harming marine life. bod monitoring and management are crucial for maintaining water quality in coastal areas and ensuring that effluent discharge doesn’t negatively impact aquatic ecosystems. bioreactor systems that use living organisms to break down and treat organic pollutants. hawaiʻi is adopting bioreactor technology in some wastewater treatment facilities, as these systems can efficiently remove contaminants while using natural biological processes. they offer a sustainable, low-energy alternative to traditional wastewater treatment, helping to preserve hawaiʻi’s fragile ecosystems. carbon sequestration carbon sequestration is the process of capturing and storing carbon dioxide (co2) from the atmosphere and other sources. in the context of wastewater, carbon sequestration can refer to the capture and storage of co2 from wastewater treatment processes, such as anaerobic digestion or other biological treatments. this can help to reduce greenhouse gas emissions and mitigate climate change impacts. hawaiʻi is exploring carbon sequestration technologies as part of its broader environmental initiatives. using anaerobic digestion or other biological treatment processes to capture co2 from wastewater could help hawaiʻi mitigate its overall greenhouse gas emissions, supporting the state’s climate change goals. cesspool an underground chamber or pit that collects and holds wastewater or sewage, allowing it to slowly leach into the surrounding soil without treatment. cesspools are a major environmental concern in hawaiʻi, as they are still used in some rural and older areas. they can contaminate groundwater and nearby water sources, posing a health risk. the state has been phasing out cesspools and replacing them with more effective wastewater treatment systems to protect water quality and public health. chemical oxygen demand (cod) a measure of the amount of oxygen required to chemically oxidize organic matter and some inorganic compounds in water. cod is used to assess water quality and the presence of potentially harmful substances that can consume oxygen during degradation. elevated cod levels can indicate pollution and the potential for oxygen depletion in water bodies. cod is a key parameter used to evaluate the effectiveness of wastewater treatment systems in hawaiʻi. elevated cod levels can indicate pollution in effluent, which is of particular concern in coastal regions. managing cod helps ensure that discharged wastewater does not deplete oxygen levels in marine ecosystems, particularly around coral reefs and fisheries. clay soils clay soils are comprised of fine particles that compact easily. they have high water holding capacity, but poor drainage. clay soils can become sticky and hard when dry and can be challenging to work with. clay soils can restrict the movement of wastewater, potentially leading to waterlogging and increased risk of contamination if not properly managed. clay soils in hawaiʻi can complicate the management of wastewater treatment systems, particularly for leach fields and septic systems. the poor drainage properties of clay can cause wastewater to pool on the surface or contaminate nearby water sources if not managed properly. special care is needed when designing systems in areas with clay soils to prevent waterlogging and contamination. clean water branch- cwb cwb stands for clean water branch, which is a regulatory branch under the hawai'i department of health. the cwb is responsible for implementing and enforcing regulations related to wastewater discharges and protecting water quality in the state. cwb plays a critical role in hawaiʻi’s wastewater management by ensuring that wastewater treatment facilities meet state water quality standards. the branch helps regulate effluent discharges, enforce wastewater treatment regulations, and monitor compliance to protect water quality and public health, especially around sensitive ecosystems like coral reefs. contaminants of emerging concern (cecs) substances that are not commonly regulated, but are emerging as potential contaminants in water sources. these contaminants can include pharmaceuticals, personal care products, pesticides, and other chemicals. cecs can have unknown or potentially harmful effects on aquatic ecosystems and human health. hawaiʻi is increasingly concerned with cecs due to their potential impact on water quality and human health. the state is focusing on identifying, monitoring, and regulating these emerging contaminants in wastewater to protect both aquatic ecosystems and public health, particularly in areas reliant on groundwater and near sensitive marine environments. coral bleaching a phenomenon in which corals lose their vibrant colors and turn white or pale due to environmental stressors, such as increased water temperature and pollution. coral bleaching is an indication of coral stress and can often lead to the death of corals and the degradation of reef ecosystems. coral bleaching is a significant environmental issue in hawaiʻi, where coral reefs are a critical part of the ecosystem and local economy. wastewater pollution, including nutrients and chemicals in treated effluent, can exacerbate coral stress and increase the frequency of coral bleaching events. hawaiʻi’s wastewater policies aim to reduce nutrient loading and prevent further damage to coral reefs. denitrification the process by which certain bacteria convert nitrates (no3-) into gaseous nitrogen compounds, such as nitrogen gas (n2) or nitrous oxide (n2o), under low-oxygen (anaerobic) conditions. denitrification helps return nitrogen to the atmosphere, completing the nitrogen cycle and reducing the accumulation of excess nitrogen compounds in ecosystems. in the context of wastewater, denitrification is important for the removal of excess nitrate from wastewater and the prevention of nitrogen pollution in water bodies. hawaiʻi has been working to integrate denitrification processes into wastewater treatment systems, especially to manage the nitrogen content in wastewater. high nitrogen levels can contribute to eutrophication and harm marine environments, such as coral reefs and nearshore waters. effective denitrification helps mitigate these impacts by reducing nitrogen in treated effluent. depth to water table the distance from the ground surface to the level at which the soil and rock are saturated with water. in hawaiʻi, understanding the depth to the water table is crucial for designing wastewater treatment systems, especially for septic tanks and leach fields. shallow water tables can lead to contamination of groundwater and surface waters, which are vital for drinking, agriculture, and ecosystem health. policies and regulations are in place to prevent wastewater systems from impacting groundwater quality. disinfection disinfection is the final step in wastewater treatment before the effluent is discharged or reused. it involves the killing or inactivation of harmful pathogens and microorganisms present in the wastewater. common methods of disinfection include the use of chemicals (such as chlorine or ozone), or ultraviolet (uv) radiation. disinfection helps ensure that the treated wastewater does not pose a risk to public health or the environment upon release. the specific disinfection method used depends on the required effluent quality standards and the intended use of the treated wastewater. disinfection is a critical step in ensuring that hawaiʻi’s treated wastewater does not pose a health risk when discharged into the environment. common methods, such as chlorine or uv radiation, are used to kill pathogens before effluent is released, ensuring that water quality standards are met and preventing contamination of both freshwater and marine ecosystems. effluent treated or untreated wastewater that flows out of a treatment plant, sewer, or industrial outfall. in hawaiʻi, effluent discharge must meet strict quality standards to protect water quality in local water bodies. discharges into the ocean or inland waters can lead to pollution, harming ecosystems like coral reefs, fisheries, and groundwater supplies. proper monitoring and treatment of effluent are critical to ensuring environmental health and complying with state water quality regulations. eutrophication a process in which a body of water becomes enriched with excess nutrients, usually nitrogen and phosphorus. this nutrient overload stimulates excessive growth of algae and other aquatic plants, leading to reduced oxygen levels and potential harm to aquatic organisms. eutrophication often occurs due to activities like agriculture, urban runoff, and wastewater discharges. eutrophication is a significant concern in hawaiʻi, where nutrient runoff from agriculture, urban development, and wastewater discharges can lead to algal blooms that deplete oxygen in water. this negatively impacts aquatic life, including marine ecosystems like coral reefs. hawaiʻi has implemented regulations to reduce nutrient loading, such as improving wastewater treatment standards and controlling agricultural runoff. gleying soil gleying soil is characterized by a gray or bluish-gray color due to prolonged waterlogging or poor drainage. the lack of oxygen in waterlogged conditions leads to a reduction in iron and other gleying soils in hawaiʻi, often found in areas with poor drainage, can impact the effectiveness of septic systems and leach fields. in regions with clay or gleying soils, wastewater may not be adequately filtered before it reaches groundwater or nearby water bodies, leading to potential contamination. proper design of wastewater treatment systems is required to mitigate these risks. greenhouse gases gases that trap heat in the earth's atmosphere and contribute to the greenhouse effect. the most common greenhouse gases include carbon dioxide (co2), methane (ch4), and nitrous oxide (n2o). human activities, such as burning fossil fuels and deforestation, have significantly increased the concentrations of greenhouse gases in the atmosphere, leading to global warming and climate change. greenhouse gas emissions from wastewater treatment processes, particularly methane from anaerobic systems, are a concern for hawaiʻi’s climate goals. hawaiʻi is working on reducing greenhouse gas emissions from wastewater treatment facilities, including through energy-efficient technologies and practices like biogas capture and utilization to reduce the state's overall carbon footprint. greywater greywater refers to the relatively clean wastewater generated from bathing, washing dishes, and laundry. in hawaiʻi, the reuse of greywater for irrigation and other non-potable purposes is becoming increasingly popular as a way to reduce freshwater demand and minimize wastewater treatment loads. state regulations are evolving to support greywater systems that ensure safety and prevent contamination of groundwater and surface waters. herbivore an organism that primarily feeds on plants or plant materials. herbivores are important to hawaiʻi’s ecosystems, including its agricultural practices. the management of wastewater that may include agricultural runoff and nutrients can impact plant life that herbivores depend on. overflows or nutrient pollution from wastewater systems can harm vegetation and disrupt local wildlife, including herbivorous species. horizonation horizonation refers to the formation of soil horizons, or distinct layers of soil, that are differentiated from each other based on their physical, chemical, and biological properties. these layers can provide clues about a soil's history, development, and potential uses. horizonation is an important concept in hawaiʻi for understanding the suitability of soils for wastewater treatment, particularly for septic systems and leach fields. different soil layers affect the movement and filtration of effluent, and understanding these properties is key for designing systems that prevent contamination of groundwater. hydrogeology the study of the distribution and movement of groundwater in the subsurface, including its interactions with geological formations. in hawaiʻi, hydrogeology is critical for understanding the behavior of wastewater in soils and groundwater. many areas in hawaiʻi rely on groundwater for drinking water, and improper wastewater treatment can lead to contamination of these vital resources. policies are designed to protect groundwater by ensuring that wastewater systems are appropriately sited and operated. infiltration the movement of water into soil or other media. in wastewater treatment, infiltration is an important process for treating effluent in soil absorption systems and removing contaminants from the water before it re-enters the groundwater system. in hawaiʻi, infiltration plays a key role in the treatment of wastewater, especially in systems like soil absorption fields or septic systems. excessive infiltration can lead to the spread of untreated or inadequately treated wastewater into the environment, affecting both groundwater quality and surface water ecosystems. careful design and management are needed to minimize these risks. inorganic matter any substance that does not contain carbon and is not derived from living organisms. examples include minerals, metals, water, and gases such as carbon dioxide and oxygen. inorganic matter, especially metals and minerals, can be found in wastewater, and its presence must be managed carefully to prevent contamination of local ecosystems. hawaiʻi’s wastewater systems must be designed to treat wastewater effectively, removing both organic and inorganic contaminants to protect water quality and public health. loamy soil loamy soil is a well-balanced soil type that contains a desirable mixture of sand, silt, and clay particles. it has good drainage while retaining adequate moisture and nutrients. loamy soil can provide effective filtration and treatment of wastewater before it reaches groundwater. loamy soils in hawaiʻi are ideal for wastewater treatment, particularly for systems that use soil absorption or leach fields. the soil’s ability to filter and retain moisture makes it effective at treating wastewater before it reaches the groundwater, ensuring safe effluent discharge and reducing the risk of contamination. mottling soil mottling soil refers to the presence of irregularly shaped spots or streaks of different color or color intensity in the soil. it can indicate variations in soil drainage, periods of waterlogging, or soil development processes. mottling is commonly observed in poorly drained soils or those with fluctuating water tables. mottling soils in hawaiʻi often indicate poorly drained areas, which can affect wastewater treatment systems like septic tanks or soil absorption fields. these soils may lead to insufficient treatment of wastewater and groundwater contamination if not properly managed. understanding mottling is essential for designing appropriate wastewater systems in these areas. nitrification the biological process by which certain bacteria convert ammonia (nh3) or ammonium (nh4+) into nitrite (no2-) and further oxidize it into nitrate (no3-). nitrification is an essential part of the nitrogen cycle and contributes to the conversion of nitrogen compounds into forms that can be taken up by plants or further transformed by denitrification. in the context of wastewater, nitrification is an essential part of the nitrogen cycle, helping to convert harmful ammonia into less harmful nitrate through the action of nitrifying bacteria in wastewater treatment systems. nitrification is essential in hawaiʻi for the management of nitrogen in wastewater. ammonia from wastewater can be harmful to aquatic ecosystems, especially coral reefs. nitrification processes are incorporated into treatment systems to ensure that harmful ammonia is converted into less toxic nitrate before effluent is discharged, thus protecting the environment. nitrogen cycle the natural biogeochemical cycle that describes the transformation of nitrogen and its compounds in the environment. the nitrogen cycle involves processes such as nitrogen fixation, nitrification, assimilation, ammonification, and denitrification. it is vital for the availability of nitrogen as a nutrient for living organisms and plays a significant role in ecosystems and agricultural systems. nitrogen pollution from wastewater is a key concern in hawaiʻi, particularly regarding nutrient runoff into sensitive marine environments like coral reefs. proper understanding and management of the nitrogen cycle in wastewater treatment systems is necessary to prevent nitrogen overloads, which can lead to eutrophication and harm local ecosystems. nsf national sanitation foundation (not to be confused with the same acronym of nsf-national science foundation). sets the national water and wastewater standards. link in hawaiʻi, nsf standards are important for ensuring that wastewater treatment technologies meet national guidelines for performance, safety, and environmental protection. these standards help ensure that systems deployed in hawaiʻi provide effective treatment and minimize potential environmental impacts. organic matter any substance that contains carbon and is derived from living organisms, or from organisms that were once alive. examples include plants, animals, and waste materials. organic matter in wastewater can contribute to oxygen depletion in receiving waters, leading to issues like eutrophication. managing organic matter in hawaiʻi’s wastewater treatment systems is vital for protecting local water bodies and aquatic life, including coral reefs, which are vulnerable to nutrient overload. pathogen a bacteria, virus, or other microoorganism that can cause disease. in hawaiʻi, wastewater treatment systems must effectively remove pathogens from effluent to prevent waterborne diseases. pathogens from untreated or poorly treated wastewater can pose a serious health risk to local communities and ecosystems, particularly in regions where wastewater is discharged into coastal waters or used for irrigation. percolate the downward movement of water through soil or other media. in wastewater treatment, percolation is important for ensuring that effluent is evenly distributed and treated by soil absorption systems. percolation plays a critical role in hawaiʻi’s wastewater treatment, particularly for septic systems and soil absorption fields. effective percolation allows treated effluent to move through the soil and be filtered, preventing contamination of groundwater supplies and ensuring that effluent is safely treated before entering the environment. percolation percolation refers to the downward movement of water through the soil profile. it is an important process for groundwater recharge and nutrient movement. percolation rate can vary depending on soil texture and structure, with sandy soils typically allowing faster percolation compared to clay soils. percolation is important for the filtration and treatment of wastewater as it passes through the soil, removing contaminants before reaching groundwater sources. in hawaiʻi, percolation rates influence the design of wastewater treatment systems. areas with slow percolation may require more advanced systems to ensure that effluent is treated properly before reaching groundwater, whereas areas with fast percolation may need additional monitoring to prevent untreated wastewater from contaminating local water sources. percolation rates the rate at which water can move through a specific soil type or other media. in wastewater treatment, percolation rates are important for designing soil absorption systems that can effectively treat and remove contaminants from effluent. lower percolation rates indicate less permeable soil, which may require the use of specialized techniques such as dosing or pressure distribution to ensure even distribution of effluent across the treatment area. hawaiʻi’s wastewater management policies consider percolation rates when designing and permitting septic systems and leach fields. lower percolation rates in clayey or compacted soils may require modifications to systems to ensure proper effluent treatment, preventing contamination of groundwater and surface water. permeability permeability refers to the ability of soil to allow the movement of air and water through its pore spaces. it is influenced by factors like soil texture and structure. soils with high permeability have good drainage and allow water to infiltrate quickly, while soils with low permeability can lead to waterlogging and poor aeration. hawaiʻi’s wastewater systems, particularly septic and soil absorption systems, rely on soil permeability to effectively filter and treat wastewater. low permeability soils in some regions may require alternative treatment methods or modifications to ensure that effluent is properly treated and does not contaminate groundwater. ph a measure of the acidity or alkalinity of a substance, such as water or soil. ph is based on the concentration of hydrogen ions (h+) present in the substance. a ph value of 7 is considered neutral, values below 7 are acidic, and values above 7 are alkaline or basic. ph is an important parameter for many biological and chemical processes and affects the survival of organisms in their habitats. in hawaiʻi, maintaining proper ph levels in wastewater treatment processes is crucial to prevent damage to infrastructure and to ensure the proper functioning of biological treatment systems, such as nitrification and denitrification. additionally, ph can affect the quality of receiving waters, including coral reefs, which are sensitive to changes in acidity. photosynthesis the process by which green plants, algae, and some bacteria convert sunlight, carbon dioxide, and water into glucose (a simple sugar) and oxygen. photosynthesis is the primary means by which energy is captured from the sun and utilized by living organisms. it is also responsible for releasing oxygen into the atmosphere. in hawaiʻi, photosynthesis is integral to maintaining healthy ecosystems, including coral reefs, mangroves, and terrestrial vegetation. wastewater management practices that ensure the protection of these ecosystems are essential for sustaining the biological processes that depend on photosynthesis. sandy soil sandy soil is characterized by large particles and a gritty texture. it drains quickly and does not hold water or nutrients well. sandy soil is characterized by good drainage and low water-holding capacity. sandy soils can allow wastewater to infiltrate quickly, which may increase the risk of contamination if not properly managed. sandy soils in hawaiʻi may allow wastewater to infiltrate too quickly, potentially leading to contamination of groundwater if not properly managed. wastewater systems in sandy areas need careful design to ensure effective treatment and prevent pollutants from leaching into local water sources. seasonal high water table indicators these are signs that indicate the highest point that groundwater is likely to rise during certain times of the year. these indicators can include the presence of certain plants, the depth of soil saturation, and other factors. seasonal high water table indicators can help plan the placement and design of wastewater systems, considering the potential risk of groundwater contamination. in hawaiʻi, seasonal high water table indicators are critical for determining where wastewater systems, especially septic tanks and soil absorption fields, can be safely placed. systems installed in areas with a high water table may risk contaminating groundwater if not designed to account for seasonal fluctuations. sediment smothering a process in which sediments, such as soil cover and settle onto the surface of aquatic habitats, including riverbeds, lakes, and coral reefs. sediment smothering can harm and suffocate organisms, disrupt feeding and reproductive activities, and degrade the overall habitat quality of aquatic ecosystems. in hawaiʻi, sediment smothering is a concern for coral reefs, which are vital to marine biodiversity and the economy. improper wastewater management, including runoff from construction or agricultural activities, can exacerbate sedimentation in coastal waters, harming aquatic life and ecosystems. siltation the process of depositing fine particles, often silt or clay, in a body of water. siltation can occur naturally through erosion and sediment transport but is often accelerated by human activities such as deforestation, construction, and agriculture. excessive siltation can lead to water pollution, reduced water clarity, and negative impacts on aquatic organisms and ecosystems. siltation in hawaiʻi can result from increased urbanization and agricultural runoff, leading to water quality issues. it can negatively impact coastal ecosystems, including coral reefs and fisheries, by reducing water clarity and blocking sunlight, which is vital for marine plant life. slope the angle or steepness of the ground surface, which affects the movement and flow of water over the land. in hawaiʻi, steep slopes can increase the risk of erosion and runoff, carrying untreated wastewater or sediments into water bodies. proper wastewater system design must account for slope to ensure proper drainage and prevent pollution of nearby streams, rivers, or coastal waters. soil amendment soil amendment is the process of adding organic or inorganic materials to soil to improve its fertility, texture, structure, or other properties. in the context of wastewater, treated wastewater can be used as a soil amendment to provide nutrients and other beneficial elements to soil for plant growth or other agricultural or landscape purposes. soil amendment can help to conserve water and prevent crop damage due to drought or poor soil quality. hawaiʻi's soil amendment practices include the use of treated wastewater to enhance soil fertility for agricultural purposes. these practices contribute to water conservation and sustainable land use but must be carefully managed to prevent nutrient overloads and contamination of local water sources. soil color the visual appearance or hue of soil, which is influenced by the composition and concentration of minerals, organic matter, and other substances present in the soil profile. soil color can provide insights into soil properties, such as fertility, composition, moisture content, and organic matter content. soil color in hawaiʻi can provide insights into soil health and its suitability for wastewater treatment. for instance, dark soils may indicate high organic matter content, while lighter soils may indicate poor fertility or drainage, factors that influence how wastewater is treated and filtered before reaching groundwater. soil compaction soil compaction refers to the process of soil becoming denser and more compressed, which can reduce the pore space in soil and reduce soil permeability, potentially restricting the movement and filtration of wastewater through the soil profile. in hawaiʻi, soil compaction can be a concern in areas with heavy traffic, construction, or poor land management. compacted soils may prevent wastewater from filtering effectively through the soil, leading to contamination of groundwater or surface waters. proper design of treatment systems and land management practices are essential to mitigate soil compaction effects. soil permeability the ability of soil to allow water to pass through it. it is influenced by factors such as soil composition and texture. hawaiʻi’s wastewater systems are highly dependent on soil permeability. in regions with low permeability, such as clayey soils, wastewater treatment may be insufficient, leading to the need for more advanced treatment systems to prevent groundwater contamination. soil properties characteristics of soil such as texture, structure, porosity, and fertility that affect its ability to retain and transmit water. in hawaiʻi, understanding soil properties is essential for designing effective wastewater treatment systems, particularly in rural areas where septic systems and soil absorption fields are common. variations in soil properties across the islands can significantly impact the performance of wastewater systems and their ability to filter contaminants. soil texture soil texture refers to the proportion of sand, silt, and clay particles in soil. the texture of soil can directly affect its ability to hold water and nutrients. soil texture influences the ability of the soil to absorb and filter wastewater, as well as the potential for wastewater to percolate into groundwater and potentially contaminate it. hawaiʻi’s diverse soil textures present both opportunities and challenges for wastewater treatment. sandy soils, which allow rapid infiltration, can pose a risk of contamination, while clayey soils may require additional treatment processes to ensure adequate filtration. soil texture is a critical factor in designing wastewater management systems that protect groundwater and surface water. suspended solids solid particles that are suspended in a liquid, usually water. suspended solids can include a variety of particles such as silt, clay, organic matter, and microorganisms. they can affect water clarity and may be harmful to aquatic life if present in high concentrations. in hawaiʻi, high levels of suspended solids in wastewater can contribute to pollution and affect water clarity. effective wastewater treatment processes must remove suspended solids to protect aquatic life, maintain water quality, and prevent environmental damage to coastal and freshwater ecosystems. sustainability sustainability, in the context of wastewater, refers to the practice of managing and using water resources in a way that meets the needs of the present generation without compromising the ability of future generations to meet their own needs. it involves balancing environmental, social, and economic factors for long-term water management. hawaiʻi’s wastewater policies emphasize sustainability by promoting efficient water use, wastewater reuse, and treatment technologies that minimize environmental impact. sustainable wastewater management is essential to protecting hawaiʻi’s unique ecosystems, particularly its coral reefs and groundwater resources. total suspended solids (tss) the measure of the total amount of solid particles, both organic and inorganic, that are suspended in water. tss is determined by filtering a water sample and weighing the residue. high tss levels can indicate poor water quality, reduced clarity, and harmful effects on aquatic life and habitats. hawaiʻi’s wastewater regulations closely monitor tss levels to ensure that treated effluent does not harm water quality. high tss levels can indicate poor treatment or the presence of pollutants that threaten marine ecosystems and public health, especially near coastal areas. volatile organic compounds (voc) organic chemicals that can easily evaporate into the air. they are derived from various sources, such as fuels, solvents, paints, and industrial processes. vocs can have both short-term and long-term health and environmental effects. they contribute to air pollution and can react with other pollutants to form smog and harmful ozone. vocs from wastewater treatment plants or industrial effluent in hawaiʻi can contribute to air pollution and negatively impact public health. managing voc emissions through proper treatment and containment is essential to comply with air quality regulations and protect community health. water budget an accounting of the inputs, outputs, and storage of water in a particular area, often used to manage water resources. in hawaiʻi, managing the water budget is crucial for ensuring the availability of freshwater resources, particularly as the state faces challenges related to drought and increasing water demand. wastewater recycling and reuse play an important role in reducing the reliance on freshwater sources and maintaining a sustainable water balance. zero-discharge a wastewater treatment process that completely eliminates any discharge of wastewater or effluent into the environment, typically through the use of advanced treatment technologies and high levels of reuse. zero-discharge systems are gaining interest in hawaiʻi as a solution to protect fragile environments, such as coastal ecosystems and groundwater sources, from wastewater contamination. implementing zero-discharge technologies could help mitigate the impact of wastewater on hawaiʻi's natural resources and align with sustainable development goals. topic 3 terminology</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.5uZacMviPto" slidebank="false" type="slide"> main menu      section 1:  water quality section 1:  water quality section 1:  water quality      section 2:  importance of soil section 2:  importance of soil section 2:  importance of soil</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6W0mhlrbu7q" slidebank="false" type="slide">  in this lesson, you have learned: summary water quality tests can be used to assess the effectiveness of wastewater treatment. excess nitrogen in the water can act like fertilizer, causing excessive growth of algae and eutrophication.    septic tanks do not remove all of the nitrogen from wastewater because they do not have an aerobic chamber to perform nitrification.  nsf 40 requires secondary-level wastewater treatment,  with set water quality parameters that can not be achieved with a septic tank alone. nsf 245 adds the additional need of 50% reduction total nitrogen.  describing the soil characteristics is important when evaluating the site for wastewater absorption and treatment capacity for designing an onsite wastewater system. the effectiveness of soil as a filter for wastewater depends on various factors, such as soil type, soil texture, drainage, and the presence of organic and inorganic components.  percolation tests are used to evaluate the soil's suitability for wastewater treatment and determine the rate at which water can infiltrate the soil. </slidetext>
+      <slidetext slideid="5oG0JyiLPjI.5dnEIcUqw3v" slidebank="false" type="slide">next steps  to finish the lesson, you'll need to complete the steps outlined below. simply return to the google classroom for the weekly quiz, assignment and discussion board. there you'll find links to all the activities in this lesson. here are your remaining activities: browse the supplementary material section:  here you'll find links to helpful online resources relating to the lesson. complete the assignment: practice applying what you've just learned. take the quiz: reinforce what you learned with a short comprehension quiz. participate in the discussion area: ask questions about anything that came up in the lesson, and share your insights. this is where we'll create a learning community. view resources: explore the decentralized wastewater resource and training center for additional information.</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.5ju6VBiD8ky" slidebank="false" type="slide"> this workforce product was funded by a grant awarded by the u.s. department of labor (dol)’s employment and training administration and is brought to you by the pacific international center for high technology research (pichtr) in partnership with wastewater alternatives &amp; innovations (wai). this curriculum and instructional design were developed by courtney kerr and gabrielle saba zimmer with support from the work-4-water advisory council.  all images used on this webinar are properly credited to their respective sources. any images that do not have explicit citations are stock photos obtained from unsplash+ or articulate360, which are used per their licensing agreements. we wish to acknowledge the following individuals and organizations for their essential contributions to this course through their work on the advisory council. their expertise and resources have greatly enriched our curriculum, ensuring its accuracy and relevancy—our thanks for their support.   cassie martin, maui department of environmental management (dem) phal mantha, ridge to reefs charlotte cheek,  hawai’i community college rachel solemsaas, vibrant hawai‘i chris nally, cloacina ramzi mansour, county of hawai‘i department of environmental management (dem) david whitney, ecosolutions llc roger babcock, civil &amp; environmental engineering and water dennis poma, advanced compliance solutions, inc. (acsi) sarah lotfikatouli, orenco systems dennis teranishi, pacific international center for high technology research (pichtr) staci taniguchi, kokoro engineering llc jim king, eljen corp steven allen, allens plumbing joyce huang, swiftwater solutions tammy trantham, missouri smallflows organization lawaia naihe, hoʻākeolapono trades academy tao yan, uh mānoa water resources research center michelle phillips, uh maui college hawai’i state department of health (doh) mike annett, maui envirotech u.s. environmental protection agency (epa) paul strum, ridge to reefs  funding and intellectual property rights compliance  this workforce product was funded by a grant awarded by the u.s. department of labor (dol)’s employment and training administration. the product was created by the recipient and does not necessarily reflect the official position of dol/eta. dol/eta makes no guarantees, warranties, or assurances of any kind, express or implied, with respect to such information, including any information on linked sites and including, but not limited to, accuracy of the information or its completeness, timeliness, usefulness, adequacy, continued availability, or ownership. this product is copyrighted by the institution that created it. as required at 2 cfr 2900.13, any intellectual property developed under a discretionary federal award process must be licensed under an open license, which allows subsequent users to copy, distribute, transmit and adapt the copyrighted work and attribute the work in the manner specified by the recipient. please contact wai for license terms. the federal government reserves a paid-up, nonexclusive and irrevocable license to reproduce, publish or otherwise use, and to authorize others to use for federal purposes: the copyright in all products developed under the grant, including a subgrant or contract under the grant or subgrant; and any rights of copyright to which the grant award recipient, subrecipient or a contractor purchases ownership under an award (including but not limited to curricula, training models, technical assistance products, and any related materials). such uses include, but are not limited to, the right to modify and distribute such products worldwide by any means, electronically or otherwise. acknowledgments</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6BkIPfzeqEv" slidebank="false" type="slide">  watch the video below to learn about the role of tkn, ammonia, and ammonium in the nitrogen cycle.   return return return return return return   the table below describes different forms of nitrogen in the environment. next  next  next  next  next  next  different forms of nitrogen in the environment | unep frontiers’ 2018/19 report, page 53  watch the video below to learn about the role of nitrogen in different parts of the wastewater treatment process.  next  next  next  next  next  next     the nitrogen cycle the nitrogen cycle explains the conversion of nitrogen into multiple chemical forms as it circulates among atmosphere, terrestrial and marine ecosystems.  the nitrogen cycle next  next  next  next  next  next </slidetext>
+      <slidetext slideid="5oG0JyiLPjI.62cohah4pRn" slidebank="false" type="slide">septic tanks do not remove all of the nitrogen from wastewater because they do not have an aerobic chamber needed for nitrification to occur before denitrification.  septic tanks perform anaerobic decomposition, which breaks down organic matter in wastewater without oxygen and generates methane, a greenhouse gas. this process does not effectively remove nitrogen from the wastewater. however, septic tanks can be modified to address this limitation by establishing an  aerobic (oxygen-rich) environment for nitrification and an anaerobic (no oxygen) environment for denitrification. this helps reduce the amount of hazardous nitrogen released into the environment.  septic tanks do not remove all of the nitrogen from wastewater because they do not have an aerobic chamber needed for nitrification to occur before denitrification.  septic tanks perform anaerobic decomposition, which breaks down organic matter in wastewater without oxygen and generates methane, a greenhouse gas. this process does not effectively remove nitrogen from the wastewater. however, septic tanks can be modified to address this limitation by establishing an  aerobic (oxygen-rich) environment for nitrification and an anaerobic (no oxygen) environment for denitrification. this helps reduce the amount of hazardous nitrogen released into the environment.  septic tanks do not remove all of the nitrogen from wastewater because they do not have an aerobic chamber needed for nitrification to occur before denitrification.  septic tanks perform anaerobic decomposition, which breaks down organic matter in wastewater without oxygen and generates methane, a greenhouse gas. this process does not effectively remove nitrogen from the wastewater. however, septic tanks can be modified to address this limitation by establishing an  aerobic (oxygen-rich) environment for nitrification and an anaerobic (no oxygen) environment for denitrification. this helps reduce the amount of hazardous nitrogen released into the environment.   after nitrification, denitrification converts nitrate (no3-) into harmless nitrogen gas (n2)   nitrification converts nitrogen ammonia into nitrate (no3-)    why septic tanks do not denitrify nitrogen  the conversion from nitrogen ammonia to gaseous nitrogen n2 is called nitrification and denitrification.  nitrification:  after nitrogen ammonia is oxidized by microorganisms in a 2-step process, ammonia is at first converted to nitrate no3-. nitrate no3- is still in the wastewater and although is less harmful than ammonia it can still cause diseases and eutrophication.  this happens in an aerobic (oxygen-rich) environment.   denitrification: after nitrification, "denitritifying" bacteria converts nitrate into harmless nitrogen gas (n2) that can be safely released into the atmosphere. this happens in an anoxic, anaerobic (no oxygen) environment.  nitrification vs. de-nitrification the conversion from nitrate (no3-) to nitrogen gas (n2) is called denitrification. this occurs in an anoxic (no oxygen) environment. under the absence of oxygen “denitrifying” microorganisms are forced to extract oxygen from nitrate to convert it to nitrogen gas.   de-nitrification: nitrogen removal  nitrification is a two-step process where nitrifying bacteria use oxygen to convert ammonia to nitrite and then to nitrate. this happens in an aerobic environment.   nitrification: nitrogen conversion   comparison comparison comparison comparison septic tanks septic tanks septic tanks septic tanks de-nitrification de-nitrification de-nitrification de-nitrification nitrification nitrification nitrification nitrification nitrification and denitrification overview in wastewater treatment, nitrogen is a major pollutant needing removal. watch the video below to learn how nitrogen undergoes two essential processes - nitrification and denitrification. </slidetext>
+      <slidetext slideid="5oG0JyiLPjI.5sSDnd5a96g" slidebank="false" type="slide">try again try again try again try again try again try again that is incorrect. please try again. incorrect continue continue continue continue continue continue you did not select the correct response. incorrect continue continue continue continue continue continue that's right! you selected the correct response. correct            submit  submit  submit  submit  submit  submit  sort the steps in the nitrification and denitrification processes. click "submit" to confirm your selection. if your sort is incorrect, the incorrect choices will be reset, and you'll have the chance to reorder them and submit your response again. nitrogen gas nitrogen gas nitrogen gas nitrogen gas nitrate nitrate nitrate nitrate ammonia ammonia ammonia ammonia nitrite nitrite nitrite nitrite     nitrification denitrification check for understanding</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.5izI9v7ObI9" slidebank="false" type="slide"> nsf standards-recycled water the nsf also sets standards for onsite residential and commercial water reuse treatment systems through nsf 350. the hawaii doh has three grades of recycled water based on wastewater treatment levels. the doh may deem other uses suitable on a case-by-case basis. see this document for more uses of reusable water.  r-1 r-2 r-3 the highest grade, treated with oxidation, filtration, and disinfection.  suitable for agricultural irrigation and cleaning, livestock drinking water, fire fighting and irrigation of a home on agricultural land or condominium property if there is a recycled manager who oversees o&amp;m. undergoes oxidation and disinfection.  used for landscaping (golf courses, residential properties with recycled water manager and freeways) ornamental plants, and above-ground food crops with minimal contact with the water. treated with oxidation only. suitable for non-edible vegetation, fodder (livestock food), seed crops, and timber and trees not bearing food crops. return return return return return return   nsf 40 and nsf 245 the department of health requires nsf245 and/or nsf40 certification in order to install advanced treatment technologies in hawai‘i under har 11-62. the table below shows the characteristics of influent wastewater (wastewater directly from the source with no treatment), and the standard levels of nsf 40 and nsf 245.   parameter influent wastewater nsf 40 nsf 245 bod 100 - 300 mg/l 25 mg/l 25 mg/l tss 100 - 360 mg/l 30 mg/l 30 mg/l ph 6.5 - 9.0 6.0 - 9.0 6.0 - 9.0 total nitrogen 35  – 70 mg/l n/a 50% reduction next  next  next  next  next  next     the national sanitation foundation (nsf) sets wastewater effluent quality standards with two primary standards: nsf 40 and nsf 245. these standards provide guidance on achieving proper wastewater treatment based on specific criteria and testing protocols set by the nsf. as we review different systems, these standards will be used to describe the effluent quality.   nsf 40 nsf 245 requires secondary-level wastewater treatment, which cannot be achieved in a septic tank alone.  includes criteria for typical wastewater pollutant parameters such as bod5, tss, and ph.  can be achieved by using an nitrifying aerobic treatment unit (atu-n) or combining a septic tank with a secondary treatment system. we will cover these systems in the next few weeks. includes the criteria of nsf 40 and adds the requirement of at least 50% removal of total nitrogen (n).  can be achieved through a denitrifying atu (atu-n/dn) or a combination of septic tanks and advanced secondary treatment systems.  the rigorous standard helps wastewater treatment providers meet a growing demand for nutrient reduction in coastal areas and sensitive environments. next  next  next  next  next  next  nsf standards overview nsf standards</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6kBtPP49qgT" slidebank="false" type="slide">nitrogen is often valued on land as fertilizer, but can be harmful in waters because excess nitrogen in the water can be a pollutant. watch the video below to learn more about the  process called eutrophication — the process where excessive nutrients in bodies of water lead to an overgrowth of algae and depletion of oxygen.  return return return return return return    this next section explores the impacts of nitrogen from wastewater on the environment and human health. watch the following video for a brief introduction.   nitrogen in water  next  next  next  next  next  next </slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6MR6JgDGokE" slidebank="false" type="slide">  this section will introduce the role water quality, chemical concentrations, nitrogen cycle, and nitrification vs. denitrification in wastewater treatment.  water quality  1</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.5pQVqocM40P" slidebank="false" type="slide">wastewater contains waterborne pathogens including viruses, bacteria and parasites. the concentration of these pathogens must be under their respective regulatory limits to reduce their impact on the environment and human health.  fecal coliform in wastewater refers to a type of bacteria that comes from the intestines of warm-blooded animals, including humans. the amount of fecal coliform is measured in water quality testing as an indicator of potential fecal contamination that may include harmful organisms in the water that can cause health problems if not properly treated.  waterborne pathogens temperature can significantly affect microbial growth, bio-activity, and wastewater treatment processes. higher temperatures can cause an increase in microbial activity, which can impact efficiency and capacity in treatment plants. in comparison, lower temperatures can decrease this microbial activity, stopping activity in onsite systems at about 35 degrees.   temperature wastewater contains several chemical contaminants, such as heavy metals, pesticides, pharmaceuticals, and more. household products, industrial discharges, commercial discharges and agricultural chemicals can all contribute to the presence of harmful substances in wastewater. if these chemicals are not treated before being discharged as effluent, they may cause severe human health and environmental consequences. chemicals ph is an essential parameter in wastewater treatment as it influences microbial activity and all chemical reactions. the neutral range (ph 6.5 to 7.5) is ideal for most treatment processes. however, deviation from neutral ph can cause issues in biological systems like ocean acidification.  ph tss measures the concentration of solid particles in wastewater. the amount of tss affects water clarity. a high tss value indicates poor water quality and can be harmful to both environmental and human health.  in the environment, high levels of tss can:  decrease the amount of dissolved oxygen in water. dissolved oxygen is needed by fish and other aquatic organisms to breathe. increase water temperature. this can make it difficult for some organisms to survive. block sunlight from reaching plants. plants need sunlight to photosynthesize, which produces oxygen for the water. high levels of tss in drinking water can: cause gastrointestinal problems, such as diarrhea and vomiting. lead to serious health problems, such as kidney damage, liver damage, and cancer  total suspended solids (tss) cod is used to quantify the amount of oxygen required for the chemical degradation of organic matter in wastewater. it is a more accurate measure of the organic load on treatment facilities. like bod, high levels of cod indicate poor water quality.  chemical oxygen demand (cod)  return return return return return return bod  refers to the amount of oxygen consumed by microorganisms as they break down organic matter and is used to indicate organic pollution in water. high bod levels signify an increased demand for oxygen, resulting in a decreased oxygen supply and poor water quality.   biological oxygen demand (bod) next  next  next  next  next  next   ph ph ph ph temp. temp. temp. temp. chemicals chemicals chemicals chemicals tss tss tss tss cod cod cod cod bod bod bod bod water quality tests water quality tests assess wastewater treatment effectiveness.  watch the video, then click each tab for important parameters.  overview pathogens pathogens pathogens pathogens </slidetext>
+      <slidetext slideid="5oG0JyiLPjI.5yedh0eAx6c" slidebank="false" type="slide"> this section reviews general soil concepts including characteristics, effects and its role on wastewater systems.  importance of soil   2</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6IYdyI7b9Tu" slidebank="false" type="slide">indicators of a seasonal high water table affect the viability and design of onsite wastewater treatment systems due to potential saturation and limited drainage capacity. for example, the presence of mottling is indicated by patchy coloration where the water table has fluctuated and gleying is identified by grey color in soil where it has been waterlogged for extended periods  seasonal high water table indicators there are three soil horizons: a horizon- the topsoil  b horizon- the subsoil c horizon- the parent material these soil horizons influence the movement and treatment of wastewater because they determine factors like infiltration rate and nutrient absorption.  horizonation watch the video below that describes and compares the different soil textures.  sandy soil sandy soil sandy soil sandy soil sandy soil sandy soil comparison comparison comparison comparison comparison comparison silt soil silt soil silt soil silt soil silt soil silt soil clay soil clay soil clay soil clay soil clay soil clay soil clay soil has the smallest particles and retains water extremely well.  this high water-holding capacity can present challenges for wastewater treatment, as it may result in poor drainage and limited oxygen availability.  these conditions can limit biological treatment processes and lead to slower treatment rates.   sandy soil sandy soil sandy soil sandy soil sandy soil sandy soil comparison comparison comparison comparison comparison comparison silt soil silt soil silt soil silt soil silt soil silt soil clay soil clay soil clay soil clay soil clay soil clay soil silt soil consists of finer particles than sandy soil, leading to better water-holding capacity and higher nutrient retention.  this soil texture can provide an ideal balance for wastewater treatment systems, as it retains moisture but still allows for adequate drainage.  silt soil can support biological treatment processes by enhancing contact time between wastewater and soil particles.  however, monitoring potential compaction issues with silt soil is important, as excessive compaction can reduce infiltration rates and potentially impact treatment performance.   sandy soil sandy soil sandy soil sandy soil sandy soil sandy soil comparison comparison comparison comparison comparison comparison silt soil silt soil silt soil silt soil silt soil silt soil clay soil clay soil clay soil clay soil clay soil clay soil     sandy soil, with its larger particles, provides good drainage due to the larger air spaces between particles. this can benefit wastewater treatment systems as it allows for the percolation and movement of water through the soil, promoting natural biological and physical treatment processes.  however, sandy soil may have lower water-holding capacity and nutrient retention, which may impact the treatment efficiency by reducing the contact time between the wastewater and the soil.   sandy soil sandy soil sandy soil sandy soil sandy soil sandy soil comparison comparison comparison comparison comparison comparison silt soil silt soil silt soil silt soil silt soil silt soil clay soil clay soil clay soil clay soil clay soil clay soil different soil textures, such as sandy, loamy, and clayey soils, have varying permeability, water-holding capacity, and nutrient retention properties, affecting how wastewater is treated. select each button below to view the three main types of soil textures and how to compare them.   sandy soil sandy soil sandy soil sandy soil sandy soil sandy soil comparison comparison comparison comparison comparison comparison silt soil silt soil silt soil silt soil silt soil silt soil clay soil clay soil clay soil clay soil clay soil clay soil soil texture soil color indicates various soil properties, such as organic matter content, drainage conditions, and mineral composition, which influence the performance of wastewater treatment systems.  soil color   seasonal high water table seasonal high water table seasonal high water table seasonal high water table horizonation horizonation horizonation horizonation texture texture texture texture color color color color soil characterization soil plays a critical role in onsite wastewater treatment systems by providing a natural filter for wastewater treatment before it reaches groundwater resources.  the physical, chemical, and biological soil characteristics ensure the removal and processing of harmful pollutants and contaminants.  describing the soil characteristics is important when evaluating the site for wastewater absorption and treatment capacity for designing an onsite wastewater system. the effectiveness of soil as a filter for wastewater depends on various factors, such as soil type, soil texture, drainage, and the presence of organic and inorganic components.  click on the buttons to learn about each of these soil characteristics.   overview</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6WVWvUStUfZ" slidebank="false" type="slide"> watch the video to review how to perform a percolation test.  return return return return return return if the percolation rate for the site is faster than five minutes per inch (mpi), the soil is unsuitable for a traditional drain field system. the drainage field would not provide any treatment as the water would travel too quickly through the soil, which could contaminate groundwater, especially if the water table is shallow.  likewise, if the percolation rate for the site is slower than 60 mpi, it is unsuitable for a traditional soil absorption system. this soil has a high clay content, resulting in slow permeability. wastewater would travel too slowly through the soil and could pond on or near the ground surface or back up into the house. these situations could result in system failure, causing odor and the spread of disease. adaptations and alternatives are required to make a drainage system work when the perc test results are too fast or too slow.  understanding test results     step 4 understanding results understanding results understanding results understanding results next  next  next  next  next  next   the next step involves pouring water into the hole and measuring the drop in water level over a specific period, usually 30 minutes. the water level drop indicates the rate at which the soil absorbs water and is measured in minutes per inch (mpi).  measure water level drop     step 3 measure water drop measure water drop measure water drop measure water drop once the hole is prepared, place a layer of one inch of coarse sand or gravel at the bottom of the hole.   add coarse sand or gravel     step 2 add gravel add gravel add gravel add gravel the first step is to dig or bore a hole with vertical walls, typically four to twelve inches in diameter, to the approximate depth onsite system. the hole walls should be scratchy to remove smeared soil and loose material should be cleared.  preparation     step 1 preparation preparation preparation preparation       step 2 add gravel add gravel add gravel add gravel     step 3 measure water drop measure water drop measure water drop measure water drop     step 4 understanding results understanding results understanding results understanding results how to perform a perc test  percolation tests, also known as perc tests, are used to evaluate the soil's suitability for wastewater treatment and determine the rate at which water can infiltrate the soil.  assessing soil permeability is vital for designing appropriate wastewater treatment systems.  perc test results determine the size of the drain field, estimate the loading rate, and ensure the long-term functionality of the treatment system.  what is a perc tes?     step 1 preparation preparation preparation preparation</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6gPM3H8KEJO" slidebank="false" type="slide"> hawaiʻi has a variety of different types of soil profiles across the islands. different soil profiles affect the performance and functionality of wastewater treatment systems.  soil permeability determines the rate and amount of water movement through the soil, affecting treatment efficiency. specific soil profiles, like soils with high clay content or shallow bedrock, can create challenges and risks related to wastewater treatment. the characteristics of soil, including ph, organic matter content, and microbial activity, influence the effectiveness of nitrification, denitrification, and nitrogen removal in a wastewater system.  it is essential to consider soil characteristics when selecting and designing the most appropriate wastewater treatment technology for each site.  soil and wastewater systems    nitrification: conversion of nitrogen to a less toxic form that can be used by the environment in limited quantities.      denitrification: removes nitrogen by converting it into a chemical unreactive form—the goal for wastewater treatment. </slidetext>
+      <slidetext slideid="5oG0JyiLPjI.63y1zSpPyH2" slidebank="false" type="slide"> exit course exit course exit course restart course restart course restart course congratulations! you have completed this week’s online webinar. in our next class meeting, we will discuss and reinforce the learning objectives and content explored in this topic. webinar complete!</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6d7Kt37TfbC" slidebank="false" type="slide">navigating through lessons to move from page to page, use the next button at the bottom of the player. make sure to interact with all buttons on a page before clicking next to ensure reviewing all content. 01 lesson structure each topic is broken down into smaller sections. if you wish to pause and resume learning later, please take note of the last slide you completed for your return. 02 starting a lesson from the menu page, click the name of the lesson you wish to display. 03   this online webinar is designed to be self-paced and self-directed, giving you the flexibility to learn at your own pace and in your own way. you can choose the order in which you view the topics, how deeply you want to study the content, and how long you want to spend on each section. while a recommended structure is provided, you can customize your learning path to meet your specific needs. course instructions </slidetext>
+      <slidetext slideid="5oG0JyiLPjI.67JSR8RZbGi" slidebank="false" type="slide">    pollution and impacts     overview of drinking water and wastewater utility sector workforce   water and wastewater science   hawai‘i water/wastewater problems and policies    wastewater disposal technology   wastewater disposal technology and innovative alternatives each webinar will focus on a new topic in the water and wastewater sector.   1  2  3  4  5  6 course topics           pollution and impacts overview of drinking water and wastewater utility sector workforce   water and wastewater science   hawai‘i water/wastewater problems and policies    wastewater disposal technology   wastewater disposal technology and innovative alternatives each webinar will focus on a new topic in the water and wastewater sector.   1  2  3  4  5  6 course topics</slidetext>
+      <slidetext slideid="5oG0JyiLPjI.6Wh1ke1jR9i" slidebank="false" type="slide">   this ʻōlelo noʻeau relates to the importance of monitoring and testing wastewater treatment processes to ensure that contaminants are removed effectively before treated water is released back into the ʻāina (land). when wastewater is not properly treated, pollutants can disrupt ecosystems. hawaiians understand the need to keep upland water sources clean to protect downstream environments. today effective wastewater treatment and disposal practices play a huge role in maintaining the health of the ʻāina (land).  topic 3: water sector science will deepen your understanding of the science behind wastewater management.you will explore the importance of water quality testing in monitoring pollutants and ensuring compliance with safety standards. the session will also cover the nitrogen cycle—how nitrogen moves through the environment and how wastewater systems must address its impacts. finally, we will examine the critical role of soil in natural and engineered systems. resources:  for more ʻōlelo hawaiʻi resources, check out kanaeokanaʻs online school: hālau ʻōlelo.  ʻōlelo noʻeau source: pukui, m. k. (1983). ʻōlelo noʻeau: hawaiian proverbs and poetical sayings. bishop museum press. meaning source: he aliʻi ka ʻāina: learning to live and teach sustainability in hawaii  topic 3 introduction ka lepo ke kumu wai, e huaʻi ana ka lepo i kai when the source of water is dirty, the dirt is carried to the sea.  ʻōlelo noʻeau #1765 “   topic 3 introduction this ʻōlelo noʻeau reflects ancestral hawaiian knowledge that pollution at the source inevitably flows downstream, impacting everything in its path—from streams to the ocean. it reinforces the wisdom that protecting water quality begins mauka, at the source, and continues throughout the entire system. when wastewater is not properly treated, it can carry harmful contaminants that disrupt ecosystems and threaten public health. as we explored in topic 2, land-based pollution—including wastewater—is one of the most serious threats to coral reefs today. this proverb underscores the longstanding native hawaiian understanding that land and sea are inherently connected. native hawaiian stewardship practices recognize this interconnectedness and manage island ecosystems with the awareness that actions taken on land directly affect the health of coastal waters. today, modern wastewater treatment plays a critical role in continuing that stewardship. testing and monitoring ensure contaminants are effectively removed before treated water is returned to the environment. by caring for water at every stage—from source to sea—we uphold a tradition of balance and responsibility. topic 3: water sector science will deepen your understanding of the science behind wastewater management. you will explore the importance of water quality testing in monitoring pollutants and ensuring compliance with safety standards. the session will also cover the nitrogen cycle—how nitrogen moves through the environment and how wastewater systems must address its impacts. finally, we will examine the critical role of soil in natural and engineered systems. through this topic webinar, we continue to connect ancestral wisdom with modern science to better protect our wai, our ʻāina, and kai. resources:  for more ʻōlelo hawaiʻi resources, check out kanaeokanaʻs online school: hālau ʻōlelo.  ʻōlelo noʻeau source: pukui, m. k. (1983). ʻōlelo noʻeau: hawaiian proverbs and poetical sayings. bishop museum press. meaning source: he aliʻi ka ʻāina: learning to live and teach sustainability in hawaii ka lepo ke kumu wai, e huaʻi ana ka lepo i kai when the source of water is dirty, the dirt is carried to the sea.  ʻōlelo noʻeau #1765 “ </slidetext>
+    </search>
+  </nav_data>
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Lato' style='font-size: 11px;' size='11' color='#BABBBA'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;">
+    <resources>
+      <resource url="https://www.waicleanwater.org/dwrtc" image="story_content/url.png" title="Resource and Training Center" />
+    </resources>
+  </resource_data>
+  <transcript_data />
+  <glossary_data>
+    <terms>
+      <term title="Activated Sludge">Secondary treatment/biological wastewater treatment process that involves the use of microorganisms in a suspension to break down organic matter and remove contaminants from water.</term>
+      <term title="Aerobic">A process that requires oxygen for oxygen loving microorganisms to break down organic matter in wastewater.</term>
+      <term title="Anaerobic">A process that occurs in the absence of oxygen where oxygen hating microorganisms break down organic matter in wastewater.</term>
+      <term title="ATU">Aerobic Treatment Unit</term>
+      <term title="Authorized Sewage Flow">The maximum allowable volume of wastewater a treatment system or facility can receive and process. It represents the approved capacity designated by regulatory authorities to ensure proper treatment and prevent system overloading.</term>
+      <term title="Basalt">Porous volcanic rock material that can be utilized as a filtration medium to remove contaminants and impurities from wastewater.</term>
+      <term title="Biochar">Biochar is a form of charcoal produced from biomass through a process called pyrolysis. In the context of wastewater, biochar can be used as a sustainable treatment option. It has the ability to adsorb and remove contaminants, such as heavy metals and organic compounds, from wastewater, thereby contributing to water quality improvement.</term>
+      <term title="Biological Oxygen Demand (BOD)">A measure of the amount of dissolved oxygen that microorganisms use for biochemical degradation of organic matter (e.g., waste) in water. BOD is often used as an indicator of water quality and the level of organic pollution. High BOD levels can deplete dissolved oxygen in water bodies, leading to harm to aquatic life and overall ecosystem health.</term>
+      <term title="Bioreactor">Systems that use living organisms to break down and treat organic pollutants.</term>
+      <term title="Blackwater">Blackwater contains wastewater from toilets and is typically highly contaminated with fecal matter, urine, and pathogens.</term>
+      <term title="Carbon Sequestration">Carbon sequestration is the process of capturing and storing carbon dioxide (CO2) from the atmosphere and other sources. In the context of wastewater, carbon sequestration can refer to the capture and storage of CO2 from wastewater treatment processes, such as anaerobic digestion or other biological treatments. This can help to reduce greenhouse gas emissions and mitigate climate change impacts.</term>
+      <term title="Certificate">A certificate is a credential that confirms an individual's successful completion of a specific program, course, or training in wastewater management. It demonstrates that the individual has gained the necessary theoretical knowledge and practical skills required to work in the field. Certificates in wastewater can vary in length and focus, ranging from short-term introductory programs to more comprehensive training programs.</term>
+      <term title="Cesspool">An underground chamber or pit that collects and holds wastewater or sewage, allowing it to slowly leach into the surrounding soil without treatment.</term>
+      <term title="Chemical Oxygen Demand (COD)">A measure of the amount of oxygen required to chemically oxidize organic matter and some inorganic compounds in water. COD is used to assess water quality and the presence of potentially harmful substances that can consume oxygen during degradation. Elevated COD levels can indicate pollution and the potential for oxygen depletion in water bodies.</term>
+      <term title="Clarifier">Clarifier, also known as settling tanks are a large tank used in wastewater treatment to allow solids to settle out of the water before it is treated further. Clarifiers use gravity to remove solids, and are typically designed to remove larger particles than settling tanks.</term>
+      <term title="Clay soils">Clay soils are comprised of fine particles that compact easily. They have high water holding capacity, but poor drainage. Clay soils can become sticky and hard when dry and can be challenging to work with. Clay soils can restrict the movement of wastewater, potentially leading to waterlogging and increased risk of contamination if not properly managed.</term>
+      <term title="Clean Water Act- CWA">The Clean Water Act (CWA) is a federal law in the United States that regulates the quality of surface waters, such as rivers, lakes, and coastal areas. It sets standards for wastewater treatment and discharge to protect water resources and maintain water quality.</term>
+      <term title="Clean Water Branch- CWB">CWB stands for Clean Water Branch, which is a regulatory branch under the Hawaiʻi Department of Health. The CWB is responsible for implementing and enforcing regulations related to wastewater discharges and protecting water quality in the state.</term>
+      <term title="Cluster System">A wastewater management system that involves multiple smaller treatment units that connect multiple homes called clusters that treat and dispose of wastewater instead of a single centralized facility. The clusters are located closer to the source of wastewater and can serve smaller communities.</term>
+      <term title="Contaminants of emerging concern (CECs)">Substances that are not commonly regulated, but are emerging as potential contaminants in water sources. These contaminants can include pharmaceuticals, personal care products, pesticides, and other chemicals. CECs can have unknown or potentially harmful effects on aquatic ecosystems and human health.</term>
+      <term title="Coral bleaching">A phenomenon in which corals lose their vibrant colors and turn white or pale due to environmental stressors, such as increased water temperature and pollution. Coral bleaching is an indication of coral stress and can often lead to the death of corals and the degradation of reef ecosystems.</term>
+      <term title="Credential">A credential in the context of wastewater refers to a validation or proof of an individual's qualification or competence in a specific area. It can be in the form of a certificate, license, or degree. A credential can demonstrate that an individual has acquired the necessary knowledge, skills, and experience to work in the wastewater industry, ensuring that they can perform their duties safely and effectively.</term>
+      <term title="Decentralized wastewater treatment">A wastewater treatment system that is located near the source of wastewater, such as individual homes or businesses, rather than in a central wastewater plant. Can include individual onsite systems and cluster</term>
+      <term title="Degree">A degree in the context of wastewater usually refers to an academic qualification awarded by a college or university upon the completion of a bachelor's, master's, or doctoral program in subjects related to wastewater science, engineering, or management. Obtaining a degree indicates a higher level of education and expertise in the field and can open up opportunities for advanced roles, research, and teaching in the wastewater industry.</term>
+      <term title="Denitrification">The process by which certain bacteria convert nitrates (NO3-) into gaseous nitrogen compounds, such as nitrogen gas (N2) or nitrous oxide (N2O), under low-oxygen (anaerobic) conditions. Denitrification helps return nitrogen to the atmosphere, completing the nitrogen cycle and reducing the accumulation of excess nitrogen compounds in ecosystems. In the context of wastewater, denitrification is important for the removal of excess nitrate from wastewater and the prevention of nitrogen pollution in water bodies.</term>
+      <term title="Department of Health- DOH">The Hawaiʻi Department of Health (DOH) is the government agency responsible for protecting and promoting the health and safety of the residents and visitors of Hawaiʻi. In the context of wastewater, DOH sets regulations and standards for wastewater treatment and disposal.</term>
+      <term title="Depth to Water Table">The distance from the ground surface to the level at which the soil and rock are saturated with water.</term>
+      <term title="Disinfection">Disinfection is the final step in wastewater treatment before the effluent is discharged or reused. It involves the killing or inactivation of harmful pathogens and microorganisms present in the wastewater. Common methods of disinfection include the use of chemicals (such as chlorine or ozone), or ultraviolet (UV) radiation. Disinfection helps ensure that the treated wastewater does not pose a risk to public health or the environment upon release. The specific disinfection method used depends on the required effluent quality standards and the intended use of the treated wastewater.</term>
+      <term title="Disposal System">Also known as absorption bed, absorption field, drainage field, and leach field. The method or system used to safely and properly get rid of treated wastewater or sewage, such as through discharge into bodies of water, land application, or other environmentally friendly means. Some systems can provide further treatment. </term>
+      <term title="Dosing Pipe">A pipe used in wastewater treatment systems to distribute treated effluent evenly across a soil absorption system. Dosing pipes are typically placed beneath the surface of the soil, and discharge effluent at specific intervals to ensure uniform distribution and percolation rates.</term>
+      <term title="Effluent">Treated or untreated wastewater that flows out of a treatment plant, sewer, or industrial outfall.</term>
+      <term title="Effluent Release Rate">The rate at which treated wastewater is released from a treatment system, typically measured in gallons per day or other flow units. The effluent release rate is an important parameter in determining the appropriate size and design of a wastewater treatment system, as well as any potential environmental impacts from the discharge of treated effluent.</term>
+      <term title="Emerging technologies">Emerging technologies are at a research stage and/or are undergoing pilot-testing or full-scale probationary approval in other states. They are not commercially available and do not have established regulatory design criteria. DOH Wastewater Branch does not currently have a process for approving these technologies</term>
+      <term title="Emitter">A device used in drip irrigation systems and other forms of wastewater treatment to release treated effluent into the soil. Emitters control the flow rate and ensure that effluent discharges evenly and uniformly across the treatment area.</term>
+      <term title="EPA - Environmental Protection Agency">The Environmental Protection Agency (EPA) is a federal agency in the United States responsible for protecting human health and the environment. In the context of wastewater, the EPA sets regulations and standards for wastewater management and treatment.</term>
+      <term title="Eutrophication">A process in which a body of water becomes enriched with excess nutrients, usually nitrogen and phosphorus. This nutrient overload stimulates excessive growth of algae and other aquatic plants, leading to reduced oxygen levels and potential harm to aquatic organisms. Eutrophication often occurs due to activities like agriculture, urban runoff, and wastewater discharges.</term>
+      <term title="Evaporation and Transpiration">Two separate processes that make up the larger process of evapotranspiration. Evaporation is the conversion of liquid water to water vapor, while transpiration is the process by which water is lost from plants through the openings in their leaves. They both contribute to the overall movement of water in the environment.</term>
+      <term title="Evapotranspiration">A process that involves the combined loss of water through both transpiration (from plant surfaces) and evaporation (from soil and water surfaces). It is a natural component of the water cycle and plays an important role in the movement and distribution of water in the environment.</term>
+      <term title="Flood Zones">Areas that are prone to flooding during periods of heavy rainfall or high water levels in rivers, lakes, or coastal areas.</term>
+      <term title="Gleying soil">Gleying soil is characterized by a gray or bluish-gray color due to prolonged waterlogging or poor drainage. The lack of oxygen in waterlogged conditions leads to a reduction in iron and other</term>
+      <term title="Greenhouse gases">Gases that trap heat in the Earth's atmosphere and contribute to the greenhouse effect. The most common greenhouse gases include carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O). Human activities, such as burning fossil fuels and deforestation, have significantly increased the concentrations of greenhouse gases in the atmosphere, leading to global warming and climate change.</term>
+      <term title="Greywater">Greywater refers to the relatively clean wastewater generated from bathing, washing dishes, and laundry.</term>
+      <term title="Herbivore">An organism that primarily feeds on plants or plant materials.</term>
+      <term title="Horizonation">Horizonation refers to the formation of soil horizons, or distinct layers of soil, that are differentiated from each other based on their physical, chemical, and biological properties. These layers can provide clues about a soil's history, development, and potential uses.</term>
+      <term title="Human Waste">Urine and feces from people, and depending on the collection system, can also include wash water and toilet paper. </term>
+      <term title="Hydrogeology">The study of the distribution and movement of groundwater in the subsurface, including its interactions with geological formations.</term>
+      <term title="Infiltration">The movement of water into soil or other media. In wastewater treatment, infiltration is an important process for treating effluent in soil absorption systems and removing contaminants from the water before it re-enters the groundwater system.</term>
+      <term title="Innovative technologie">Innovative technologies are commercially available outside of Hawai’i, but do not have established regulatory design criteria and would require design review by DOH Wastewater Branch</term>
+      <term title="Inorganic Matter">Any substance that does not contain carbon and is not derived from living organisms. Examples include minerals, metals, water, and gases such as carbon dioxide and oxygen.</term>
+      <term title="IWS">IWS stands for individual wastewater systems, also known as On-Site Wastewater Treatment Systems. IWS are installed in areas where connection to a centralized sewer system is not feasible or cost-effective. These systems treat and dispose of wastewater on-site, typically using a septic tank and soil absorption system. IWS require regular maintenance and monitoring to ensure proper functioning and prevent contamination of groundwater and surface water.</term>
+      <term title="License">A license is a formal authorization issued by a regulatory authority that grants an individual the legal permission to practice a specific profession or carry out certain activities in the wastewater industry. To obtain a license, individuals typically need to meet specific education and experience requirements, pass an examination, and adhere to professional standards and ethics. Holding a license ensures that individuals have met the necessary qualifications and are competent to perform their job duties.</term>
+      <term title="Loamy soil">Loamy soil is a well-balanced soil type that contains a desirable mixture of sand, silt, and clay particles. It has good drainage while retaining adequate moisture and nutrients.  Loamy soil can provide effective filtration and treatment of wastewater before it reaches groundwater.</term>
+      <term title="Maximum Contaminant Levels (MCL)">Maximum Contaminant Levels (MCL) are the highest allowable concentrations of specific pollutants or contaminants in drinking water, as established by the EPA. These levels are set to protect public health and are legally enforceable standards.</term>
+      <term title="Maximum Daily Sewage">The maximum amount of sewage or wastewater allowed to be discharged into the environment in a single day, usually regulated by environmental or wastewater treatment authorities.</term>
+      <term title="Mottling soil">Mottling soil refers to the presence of irregularly shaped spots or streaks of different color or color intensity in the soil. It can indicate variations in soil drainage, periods of waterlogging, or soil development processes. Mottling is commonly observed in poorly drained soils or those with fluctuating water tables.</term>
+      <term title="National Pollutant Discharge Elimination System (NPDES)">The National Pollutant Discharge Elimination System (NPDES) is a national program in the United States that regulates the discharge of pollutants into the waters of the country, including wastewater and stormwater. Facilities that discharge pollutants are required to obtain permits under this program.</term>
+      <term title="Nitrification">The biological process by which certain bacteria convert ammonia (NH3) or ammonium (NH4+) into nitrite (NO2-) and further oxidize it into nitrate (NO3-). Nitrification is an essential part of the nitrogen cycle and contributes to the conversion of nitrogen compounds into forms that can be taken up by plants or further transformed by denitrification. In the context of wastewater, nitrification is an essential part of the nitrogen cycle, helping to convert harmful ammonia into less harmful nitrate through the action of nitrifying bacteria in wastewater treatment systems.</term>
+      <term title="Nitrogen cycle">The natural biogeochemical cycle that describes the transformation of nitrogen and its compounds in the environment. The nitrogen cycle involves processes such as nitrogen fixation, nitrification, assimilation, ammonification, and denitrification. It is vital for the availability of nitrogen as a nutrient for living organisms and plays a significant role in ecosystems and agricultural systems.</term>
+      <term title="Non-Sewered System">A localized, small-scale system for managing human waste not connected to a networked sewer system.</term>
+      <term title="Onsite Treatment">A type of decentralized wastewater treatment where the treatment process occurs on the property where the wastewater is generated, such as septic systems.</term>
+      <term title="Organic Matter">Any substance that contains carbon and is derived from living organisms, or from organisms that were once alive. Examples include plants, animals, and waste materials.</term>
+      <term title="OWTS">OWTS stands for On-Site Wastewater Treatment Systems, also known as individual wastewater systems (IWS). OWTS are installed in areas where connection to a centralized sewer system is not feasible or cost-effective. These systems treat and dispose of wastewater on-site, typically using a septic tank and soil absorption system. OWTS require regular maintenance and monitoring to ensure proper functioning and prevent contamination of groundwater and surface water.</term>
+      <term title="Pathogen">A bacteria, virus, or other microoorganism that can cause disease.</term>
+      <term title="Percolate">The downward movement of water through soil or other media. In wastewater treatment, percolation is important for ensuring that effluent is evenly distributed and treated by soil absorption systems.</term>
+      <term title="Percolation">Percolation refers to the downward movement of water through the soil profile. It is an important process for groundwater recharge and nutrient movement. Percolation rate can vary depending on soil texture and structure, with sandy soils typically allowing faster percolation compared to clay soils. Percolation is important for the filtration and treatment of wastewater as it passes through the soil, removing contaminants before reaching groundwater sources.</term>
+      <term title="Percolation Rates">The rate at which water can move through a specific soil type or other media. In wastewater treatment, percolation rates are important for designing soil absorption systems that can effectively treat and remove contaminants from effluent. Lower percolation rates indicate less permeable soil, which may require the use of specialized techniques such as dosing or pressure distribution to ensure even distribution of effluent across the treatment area.</term>
+      <term title="Permeability">Permeability refers to the ability of soil to allow the movement of air and water through its pore spaces. It is influenced by factors like soil texture and structure. Soils with high permeability have good drainage and allow water to infiltrate quickly, while soils with low permeability can lead to waterlogging and poor aeration. </term>
+      <term title="pH">A measure of the acidity or alkalinity of a substance, such as water or soil. pH is based on the concentration of hydrogen ions (H+) present in the substance. A pH value of 7 is considered neutral, values below 7 are acidic, and values above 7 are alkaline or basic. pH is an important parameter for many biological and chemical processes and affects the survival of organisms in their habitats.</term>
+      <term title="Photosynthesis">The process by which green plants, algae, and some bacteria convert sunlight, carbon dioxide, and water into glucose (a simple sugar) and oxygen. Photosynthesis is the primary means by which energy is captured from the sun and utilized by living organisms. It is also responsible for releasing oxygen into the atmosphere.</term>
+      <term title="Preliminary treatment">Preliminary treatment is the first stage of wastewater treatment. It involves the removal of large solids and debris from the wastewater through processes such as screening and grit removal. Preliminary treatment helps prevent damage to equipment and clogging in subsequent treatment processes, and protects the structures and components of the wastewater treatment plant.</term>
+      <term title="Primary treatment">Primary treatment is the second stage of wastewater treatment. It aims to remove suspended solids and organic matter from the wastewater through physical processes such as sedimentation and flotation. During primary treatment, heavy solids settle to the bottom of sedimentation tanks, forming a sludge layer, while lighter solids float to the surface and are skimmed off. Primary treatment helps reduce the organic load of the wastewater and prepares it for further treatment processes.</term>
+      <term title="Safe Drinking Water Act- SDWA">The Safe Drinking Water Act (SDWA) is a federal law in the United States that regulates the quality of drinking water. It establishes the standards and requirements for the treatment and distribution of drinking water to ensure its safety for public consumption.</term>
+      <term title="Safe Drinking Water Branch- SDWB">SDWB stands for Safe Drinking Water Branch, another regulatory branch under the Hawaiʻi Department of Health. The SDWB is responsible for ensuring the safety and quality of public drinking water supplies in Hawaiʻi, including setting standards and conducting inspections.</term>
+      <term title="Sandy soil">Sandy soil is characterized by large particles and a gritty texture. It drains quickly and does not hold water or nutrients well. Sandy soil is characterized by good drainage and low water-holding capacity. Sandy soils can allow wastewater to infiltrate quickly, which may increase the risk of contamination if not properly managed.</term>
+      <term title="Santation System"> Functional units for collecting human waste and wastewater that includes container systems, septic systems, and sewer systems.</term>
+      <term title="Scum">Scum refers to a floating layer of organic matter that forms on the surface of wastewater during the treatment process. It is typically composed of substances such as oils, grease, and other floating debris that are present in the wastewater. Exceess scum can lead to unpleasant odors, inhibit the growth of beneficial bacteria, and cause issues with equipment and processes downstream.</term>
+      <term title="Seasonal high water table indicators">These are signs that indicate the highest point that groundwater is likely to rise during certain times of the year. These indicators can include the presence of certain plants, the depth of soil saturation, and other factors. Seasonal high water table indicators can help plan the placement and design of wastewater systems, considering the potential risk of groundwater contamination.</term>
+      <term title="Secondary treatment">Secondary treatment is the third stage of wastewater treatment. It involves the biological treatment of the wastewater to remove dissolved and suspended organic matter that remains after primary treatment. The most common method used in secondary treatment is the activated sludge process, in which microorganisms break down organic matter in the presence of oxygen. Secondary treatment helps further reduce the organic content of the wastewater and improves its quality before further treatment or discharge.</term>
+      <term title="Sediment smothering">A process in which sediments, such as soil cover and settle onto the surface of aquatic habitats, including riverbeds, lakes, and coral reefs. Sediment smothering can harm and suffocate organisms, disrupt feeding and reproductive activities, and degrade the overall habitat quality of aquatic ecosystems.</term>
+      <term title="Settling Tank">Settling tanks, also known as clarfiers are a tank used in wastewater treatment to allow solids to settle out of the wastewater before it is treated further. Settling tanks can be designed to remove a specific size range of solids, and are often used in combination with other treatment processes such as sedimentation and filtration.</term>
+      <term title="Sewage">Sewage is human waste transported specifically through sewers. Sewage is a major component of wastewater.</term>
+      <term title="Sewered System">A network of underground pipes or tunnels that transports wastewater either to a treatment plant or directly into the environment.</term>
+      <term title="Siltation">The process of depositing fine particles, often silt or clay, in a body of water. Siltation can occur naturally through erosion and sediment transport but is often accelerated by human activities such as deforestation, construction, and agriculture. Excessive siltation can lead to water pollution, reduced water clarity, and negative impacts on aquatic organisms and ecosystems.</term>
+      <term title="Sizing Criteria">Specific guidelines or parameters used to determine the appropriate size or capacity of a wastewater treatment system, such as the volume of sewage it can effectively handle or a house’s number of bedrooms it can accommodate. Sizing criteria ensure that the system functions efficiently and meets the required standards.</term>
+      <term title="Skimming Tank">A tank used in wastewater treatment to remove floatable materials such as grease and oils from the surface of the wastewater. Skimming tanks use surface tension and gravity to capture and remove floatable materials, which can interfere with downstream treatment processes if not removed.</term>
+      <term title="Slope">The angle or steepness of the ground surface, which affects the movement and flow of water over the land.</term>
+      <term title="Sludge">Solid waste material produced during the wastewater treatment process, typically consisting of a mixture of solids and liquids.</term>
+      <term title="Soil Amendment">Soil amendment is the process of adding organic or inorganic materials to soil to improve its fertility, texture, structure, or other properties. In the context of wastewater, treated wastewater can be used as a soil amendment to provide nutrients and other beneficial elements to soil for plant growth or other agricultural or landscape purposes. Soil amendment can help to conserve water and prevent crop damage due to drought or poor soil quality.</term>
+      <term title="Soil color">The visual appearance or hue of soil, which is influenced by the composition and concentration of minerals, organic matter, and other substances present in the soil profile. Soil color can provide insights into soil properties, such as fertility, composition, moisture content, and organic matter content.</term>
+      <term title="Soil compaction">Soil compaction refers to the process of soil becoming denser and more compressed, which can reduce the pore space in soil and reduce soil permeability, potentially restricting the movement and filtration of wastewater through the soil profile.</term>
+      <term title="Soil Permeability">The ability of soil to allow water to pass through it. It is influenced by factors such as soil composition and texture.</term>
+      <term title="Soil Properties">Characteristics of soil such as texture, structure, porosity, and fertility that affect its ability to retain and transmit water.</term>
+      <term title="Soil texture">Soil texture refers to the proportion of sand, silt, and clay particles in soil. The texture of soil can directly affect its ability to hold water and nutrients. Soil texture influences the ability of the soil to absorb and filter wastewater, as well as the potential for wastewater to percolate into groundwater and potentially contaminate it.</term>
+      <term title="Stormwater">Stormwater is the runoff from rain or snow that carries pollutants from streets, parking lots, and other urban areas.</term>
+      <term title="Stormwater permitting">Stormwater permitting relates to the regulation and management of stormwater runoff, which occurs when rainwater or snowmelt flows over the land and is not absorbed into the ground. This runoff can pick up pollutants such as oil, chemicals, and debris from surfaces like roads, parking lots, and construction sites, and carry them into nearby water bodies. Stormwater permitting involves obtaining a permit that sets guidelines and requirements for entities like municipalities, businesses, and industries to manage and control stormwater runoff. These permits typically outline measures such as installing retention ponds, implementing best management practices, and monitoring water quality to prevent or reduce the pollution caused by stormwater runoff.</term>
+      <term title="Subsurface Wastewater Infiltration System (SWIS)">A wastewater treatment system that involves injecting treated wastewater into the soil beneath the surface, where it is filtered and treated further by the underlying geologic layers. It is a type of soil absorption system designed to treat and dispose of wastewater in areas where conventional sewer systems are not available.</term>
+      <term title="Surface Water Setback">A specified distance or buffer zone required between a development site or wastewater facility and a surface water body, such as a river, lake, or coastal area. It aims to prevent pollution and protect the water quality of surface waters from potential contamination.</term>
+      <term title="Suspended Solids">Solid particles that are suspended in a liquid, usually water. Suspended solids can include a variety of particles such as silt, clay, organic matter, and microorganisms. They can affect water clarity and may be harmful to aquatic life if present in high concentrations.</term>
+      <term title="Sustainability">Sustainability, in the context of wastewater, refers to the practice of managing and using water resources in a way that meets the needs of the present generation without compromising the ability of future generations to meet their own needs. It involves balancing environmental, social, and economic factors for long-term water management.</term>
+      <term title="Tertiary treatment">Tertiary treatment is the fourth and advanced stage of wastewater treatment. It focuses on removing remaining pollutants and contaminants that are not effectively removed in primary and secondary treatment. Tertiary treatment often involves processes such as filtration, disinfection, and nutrient removal. The goal is to produce effluent of a high quality that can be safely discharged or reused for specific purposes such as irrigation or industrial processes. Tertiary treatment is not always required for all wastewater treatment, but it provides an extra level of treatment for stringent effluent quality standards or specific water reuse applications.</term>
+      <term title="Total Maximum Daily Load (TMDL)">Total Maximum Daily Load (TMDL) refers to the maximum amount of a pollutant that a water body can receive while still meeting water quality standards. TMDLs are specific to individual water bodies and are used to develop plans and strategies to reduce pollution and improve water quality.</term>
+      <term title="Total Maximum Daily Loads (TMDL)">Total Maximum Daily Loads refer to the maximum amount of pollutants a water body, such as a river or lake, can handle while meeting water quality standards. In simpler terms, it's like a "pollution budget" for a particular waterway. The TMDL is calculated by considering the water body's capacity to handle pollutants and the desired water quality standards. TMDL identifies and regulates the level of pollutants that can be released into water bodies, effectively safeguarding their health and preventing degradation.</term>
+      <term title="Total Suspended Solids (TSS)">The measure of the total amount of solid particles, both organic and inorganic, that are suspended in water. TSS is determined by filtering a water sample and weighing the residue. High TSS levels can indicate poor water quality, reduced clarity, and harmful effects on aquatic life and habitats.</term>
+      <term title="Transpiration and Evaporation">Two separate processes that make up the larger process of evapotranspiration. Evaporation is the conversion of liquid water to water vapor, while transpiration is the process by which water is lost from plants through the openings in their leaves. They both contribute to the overall movement of water in the environment.</term>
+      <term title="Treatment System">A process used to remove impurities and harmful substances from wastewater or sewage in order to make it safe for disposal or reuse.</term>
+      <term title="UN SDG">UN SDG stands for United Nations Sustainable Development Goals. These goals are a collection of 17 global goals adopted by United Nations member states in 2015 to address various social, economic, and environmental challenges, including issues related to water, sanitation, and sustainable development.</term>
+      <term title="UN SDG Goal 6">UN SDG Goal 6 specifically focuses on ensuring access to clean water and sanitation for all. It aims to improve water quality, increase water efficiency, promote sustainable water usage, provide access to basic sanitation services, and enhance water-related ecosystems and cooperation at local, national, and global levels.</term>
+      <term title="Underground Injection Control (UIC)">UIC is a process of injecting fluids into underground aquifers. UIC are used in Hawaiʻi to dispose of hazardous and non-hazardous waste by injecting it into underground aquifers where it will be isolated from the environment. If not properly designed, constructed, and operated, UIC wells can pose a risk to the quality of underground sources of drinking water</term>
+      <term title="Volatile Organic Compounds (VOC)">Organic chemicals that can easily evaporate into the air. They are derived from various sources, such as fuels, solvents, paints, and industrial processes. VOCs can have both short-term and long-term health and environmental effects. They contribute to air pollution and can react with other pollutants to form smog and harmful ozone.</term>
+      <term title="Wastewater Branch- WWB">WWB stands for Wastewater Branch, which is also a regulatory branch under the Hawaiʻi Department of Health. The WWB oversees the regulation and management of wastewater discharges in the state, including the development of wastewater treatment standards and permits for wastewater treatment facilities.</term>
+      <term title="Water Budget">An accounting of the inputs, outputs, and storage of water in a particular area, often used to manage water resources.</term>
+      <term title="Zero-Discharge">A wastewater treatment process that completely eliminates any discharge of wastewater or effluent into the environment, typically through the use of advanced treatment technologies and high levels of reuse.</term>
+    </terms>
+  </glossary_data>
+</bwFrame>
